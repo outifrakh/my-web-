@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>موقعي التقني الاحترافي</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo">مهندس أنظمة وحماية</div>
+        <ul class="nav-links">
+            <li><a href="#about">من أنا</a></li>
+            <li><a href="#projects">المشاريع</a></li>
+            <li><a href="#contact">التواصل</a></li>
+        </ul>
+        <button id="themeToggle">تبديل المظهر</button>
+    </nav>
+
+    <header id="about" class="hero-section">
+        <div class="hero-content">
+            <h1>مرحباً، أنا مطور وأنظمة مخصصة</h1>
+            <p>متخصص في بناء البنى التحتية للمواقع، تطوير تطبيقات الويب عالية الأداء، واختبار أمن الأنظمة والشبكات.</p>
+        </div>
+    </header>
+
+    <main>
+        <section id="projects" class="projects-section">
+            <h2 class="section-title">أبرز المشاريع التقنية</h2>
+            <div class="projects-grid">
+                
+                <div class="project-card">
+                    <h3>نظام محاكاة البيئات المفتوحة</h3>
+                    <p>مشروع طموح لتطوير محاكاة واقعية ثلاثية الأبعاد باستخدام تقنيات التصوير المحيطي والخرائط المتقدمة.</p>
+                    <span class="tech-tag">JavaScript</span>
+                </div>
+
+                <div class="project-card">
+                    <h3>أدوات فحص الحماية والشبكات</h3>
+                    <p>تطوير سكريبتات مخصصة لتحليل البروتوكولات، أتمتة اختبارات الاختراق، وتعزيز أمن الشبكات والـ SSH.</p>
+                    <span class="tech-tag">Node.js</span>
+                </div>
+
+            </div>
+        </section>
+
+        <section id="contact" class="contact-section">
+            <h2 class="section-title">تواصل معي</h2>
+            <form id="contactForm" class="contact-form">
+                <input type="text" id="name" placeholder="الاسم الكامل" required>
+                <input type="email" id="email" placeholder="البريد الإلكتروني" required>
+                <textarea id="message" rows="5" placeholder="نص الرسالة..." required></textarea>
+                <button type="submit">إرسال الرسالة</button>
+            </form>
+            <p id="formFeedback" class="feedback-msg"></p>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 جميع الحقوق محفوظة.</p>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+<!-- </html> -->
